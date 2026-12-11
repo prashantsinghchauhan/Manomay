@@ -1,0 +1,6 @@
+# Manomay - The Interior Studio (Gurugram)
+# AI Crawler Policy: to_confirm (default allow standard search crawlers; confirm AI bot preferences with client before restricting)
+User-agent: *
+Allow: /
+
+Sitemap: https://manomay-interior-studio.onrender.com/sitemap.xml
